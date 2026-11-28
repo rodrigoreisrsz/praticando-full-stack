@@ -10,15 +10,17 @@ import lombok.Setter;
 public class UserResponse {
     private Long id;
     private String email;
+    private String jwt;
 
 
 
     public UserResponse(){
     }
 
-    public UserResponse(User user) {
+    public UserResponse(User user, String jwt) {
         this.id = user.getId();
         this.email = user.getEmail();
+        this.jwt = jwt;
     }
 
 }
