@@ -30,14 +30,14 @@ public class User implements UserDetails {
 
 
 
-
     public User(){}
 
-    public User(@Nullable String name, @Nullable String password, @Nullable String email, Role role) {
+
+    public User(@Nullable String name, @Nullable String password, @Nullable String email) {
         this.email = email;
         this.name = name;
         this.password = password;
-        this.role = role;
+
     }
 
     @Override

@@ -36,12 +36,17 @@ public class UserService {
     }
 
     public UserResponse cadastrar(@Valid UserRequest user){
+        String emailFormatado = user.getEmail().trim().toLowerCase();
+
+        if(repository.existsByEmail(emailFormatado)){
+            throw new IllegalArgumentException("Este e-mail já está sendo usado.");
+        }
+
+
 
         String name = user.getName();
         String password = passwordEncoder.encode(user.getPassword());
-        String email =  user.getEmail();
-
-        User usuario = new User(name, password, email);
+        User usuario = new User(name, password, emailFormatado);
         User usuarioCreate = repository.save(usuario);
         String jwtToken = tokenService.generateToken(usuarioCreate);
         return new UserResponse(usuarioCreate, jwtToken);
