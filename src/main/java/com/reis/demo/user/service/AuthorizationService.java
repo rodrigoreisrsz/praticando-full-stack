@@ -1,6 +1,6 @@
-package com.reis.demo.service;
+package com.reis.demo.user.service;
 
-import com.reis.demo.repository.UserRepository;
+import com.reis.demo.user.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

@@ -1,6 +1,6 @@
-package com.reis.demo.repository;
+package com.reis.demo.user.repository;
 
-import com.reis.demo.entities.User;
+import com.reis.demo.user.entities.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

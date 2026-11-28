@@ -1,5 +1,5 @@
 package com.reis.demo.config;
-import com.reis.demo.service.TokenService;
+import com.reis.demo.user.service.TokenService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

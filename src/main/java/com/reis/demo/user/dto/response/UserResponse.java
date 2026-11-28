@@ -1,7 +1,7 @@
-package com.reis.demo.dto.response;
+package com.reis.demo.user.dto.response;
 
 
-import com.reis.demo.entities.User;
+import com.reis.demo.user.entities.User;
 import lombok.Getter;
 import lombok.Setter;
 

@@ -1,11 +1,11 @@
-package com.reis.demo.service;
+package com.reis.demo.user.service;
 
-import com.reis.demo.dto.request.UserLoginRequest;
-import com.reis.demo.dto.request.UserRequest;
-import com.reis.demo.dto.response.UserResponse;
-import com.reis.demo.entities.User;
-import com.reis.demo.repository.UserRepository;
-import com.reis.demo.security.UserJWT;
+import com.reis.demo.user.dto.request.UserLoginRequest;
+import com.reis.demo.user.dto.request.UserRequest;
+import com.reis.demo.user.dto.response.UserResponse;
+import com.reis.demo.user.entities.User;
+import com.reis.demo.user.repository.UserRepository;
+import com.reis.demo.user.security.UserJWT;
 import org.apache.coyote.BadRequestException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

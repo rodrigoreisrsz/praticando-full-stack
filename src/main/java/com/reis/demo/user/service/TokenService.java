@@ -1,6 +1,6 @@
-package com.reis.demo.service;
+package com.reis.demo.user.service;
 
-import com.reis.demo.entities.User;
+import com.reis.demo.user.entities.User;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import io.jsonwebtoken.JwtException;

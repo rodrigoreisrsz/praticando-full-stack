@@ -1,7 +1,7 @@
-package com.reis.demo.security;
+package com.reis.demo.user.security;
 
-import com.reis.demo.entities.User;
-import com.reis.demo.repository.UserRepository;
+import com.reis.demo.user.entities.User;
+import com.reis.demo.user.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

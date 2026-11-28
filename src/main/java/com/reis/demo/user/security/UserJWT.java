@@ -1,6 +1,6 @@
-package com.reis.demo.security;
+package com.reis.demo.user.security;
 
-import com.reis.demo.entities.User;
+import com.reis.demo.user.entities.User;
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;

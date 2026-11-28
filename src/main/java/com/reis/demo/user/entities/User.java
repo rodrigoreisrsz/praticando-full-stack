@@ -1,4 +1,4 @@
-package com.reis.demo.entities;
+package com.reis.demo.user.entities;
 
 import jakarta.annotation.Nullable;
 import jakarta.persistence.*;

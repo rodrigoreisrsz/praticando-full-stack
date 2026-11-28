@@ -1,9 +1,9 @@
-package com.reis.demo.controller;
+package com.reis.demo.user.controller;
 
-import com.reis.demo.dto.request.UserLoginRequest;
-import com.reis.demo.dto.request.UserRequest;
-import com.reis.demo.dto.response.UserResponse;
-import com.reis.demo.service.UserService;
+import com.reis.demo.user.dto.request.UserLoginRequest;
+import com.reis.demo.user.dto.request.UserRequest;
+import com.reis.demo.user.dto.response.UserResponse;
+import com.reis.demo.user.service.UserService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

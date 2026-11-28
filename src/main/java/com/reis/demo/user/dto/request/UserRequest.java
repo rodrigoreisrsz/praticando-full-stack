@@ -1,4 +1,4 @@
-package com.reis.demo.dto.request;
+package com.reis.demo.user.dto.request;
 
 import jakarta.annotation.Nullable;
 import jakarta.persistence.Column;
