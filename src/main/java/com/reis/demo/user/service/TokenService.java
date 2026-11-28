@@ -51,7 +51,7 @@ public class TokenService {
 
     public String generateToken(User user) {
         return Jwts.builder()
-                .setIssuer("Finanças")
+                .setIssuer("Ecommerce")
                 .setSubject(user.getEmail())
                 .setIssuedAt(new Date())
                 .setExpiration(

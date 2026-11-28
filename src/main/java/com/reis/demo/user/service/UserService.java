@@ -48,20 +48,19 @@ public class UserService {
 
     }
     public UserResponse login (@Valid UserLoginRequest user) {
-        try {
+
             UsernamePasswordAuthenticationToken token = new UsernamePasswordAuthenticationToken(user.getEmail(), user.getPassword());
             Authentication authentication = authenticationManager.authenticate(token);
 
             User userLogin = (User) authentication.getPrincipal();
-            String jwt = tokenService.generateToken(userLogin);
-
-
-            return new UserResponse(userLogin, jwt);
-        } catch (Exception e) {
-            e.printStackTrace();
-            System.out.println("Erro aqui");
+        String jwt = null;
+        if (userLogin != null) {
+            jwt = tokenService.generateToken(userLogin);
         }
-        return null;
+
+
+        return new UserResponse(userLogin, jwt);
+
     }
 
     }

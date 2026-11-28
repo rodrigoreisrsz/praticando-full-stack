@@ -24,15 +24,20 @@ public class User implements UserDetails {
     private String password;
     @Column(unique = true, nullable = false)
     private String email;
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private Role role = Role.USER;
+
 
 
 
     public User(){}
 
-    public User(@Nullable String name, @Nullable String password, @Nullable String email) {
+    public User(@Nullable String name, @Nullable String password, @Nullable String email, Role role) {
         this.email = email;
         this.name = name;
         this.password = password;
+        this.role = role;
     }
 
     @Override
